@@ -1,6 +1,6 @@
 # sm-agent
 
-A desktop app that wraps Claude Code so a small dev team can handle daily system-maintenance work (customer requests, analysis, replies, work logs) from a single window.
+A desktop app that wraps an AI coding agent CLI (currently Claude Code) so a small dev team can handle daily system-maintenance work (customer requests, analysis, replies, work logs) from a single window.
 
 I built it for my own team. It is used daily by our developers and ships updates through CI.
 
